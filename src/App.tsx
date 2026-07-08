@@ -121,7 +121,7 @@ function ProductVisual({ product, isDark }: { product: Product; isDark: boolean 
           className="-right-5 -top-12 bottom-auto z-10 w-[min(24%,136px)]"
         />
 
-        <div className="relative z-[1] mb-6 flex items-start justify-between gap-5 pr-24 max-sm:pr-16">
+        <div className="relative z-[1] mb-6 flex items-start justify-between gap-5 pr-24 max-sm:flex-col max-sm:pr-16">
           <div>
             <p className="m-0 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#918797]">
               QID CONNECT · GOVERNED GATEWAY
@@ -536,8 +536,8 @@ function App() {
               width="820"
               height="820"
             />
-            <div className="absolute bottom-[16%] right-[12%] flex min-h-16 flex-col justify-center rounded-lg border border-black/10 bg-white/85 px-4 py-3.5 shadow-[0_24px_70px_rgba(37,22,55,0.13)] dark:border-white/15 dark:bg-white/10">
-              <span className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#918797]">QiD</span>
+            <div className="absolute bottom-[2%] left-1/2 flex min-h-16 -translate-x-1/2 flex-col items-center justify-center rounded-lg border border-black/10 bg-white/85 px-4 py-3.5 text-center shadow-[0_24px_70px_rgba(37,22,55,0.13)] dark:border-white/15 dark:bg-white/10">
+              <span className="font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-[#918797] text-center">QiD</span>
               <b>Your AI co-pilot</b>
             </div>
           </div>

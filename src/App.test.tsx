@@ -60,9 +60,11 @@ describe("QiD landing page", () => {
   it("centers the mascot label content with Tailwind utilities", () => {
     render(<App />);
 
-    expect(screen.getByText("Your AI co-pilot").parentElement?.className).toContain(
-      "justify-center",
-    );
+    const labelClassName = screen.getByText("Your AI co-pilot").parentElement?.className;
+
+    expect(labelClassName).toContain("left-1/2");
+    expect(labelClassName).toContain("-translate-x-1/2");
+    expect(labelClassName).toContain("justify-center");
   });
 
   it("binds Tailwind dark utilities to the app data-theme instead of OS preference", () => {
@@ -92,6 +94,12 @@ describe("QiD landing page", () => {
 
     expect(appSource).toContain("overflow-visible");
     expect(appSource).not.toContain("overflow-hidden rounded-lg border p-7");
+  });
+
+  it("stacks the Connect visual header on small screens", () => {
+    const appSource = readFileSync("src/App.tsx", "utf8");
+
+    expect(appSource).toContain("max-sm:flex-col max-sm:pr-16");
   });
 
   it("renders the reference-style product panels", () => {
